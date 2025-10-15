@@ -1,0 +1,26 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #0f2027; /* gradient start */
+  background: linear-gradient(to right, #2c5364, #203a43, #0f2027);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.clock-container {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 40px 60px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px #00ffff33;
+  text-align: center;
+}
+
+.clock {
+  font-size: 60px;
+  color: #ffffff;
+  font-weight: bold;
+  letter-spacing: 2px;
+}

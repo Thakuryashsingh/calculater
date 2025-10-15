@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Glassmorphism Download UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scene">
+    <div class="card" role="region" aria-label="Download card">
+      <div class="header">
+        <div class="file-icon" aria-hidden>
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z" stroke="#e6f2ff" stroke-width="1.2" stroke-linejoin="round"/>
+            <path d="M14 3v6h6" stroke="#e6f2ff" stroke-width="1.2" stroke-linejoin="round"/>
+            <path d="M9 12h6" stroke="#e6f2ff" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="meta">
+          <h3 class="title">App_Update_v3.2.zip</h3>
+          <div class="sub">Size: 124.6 MB • Secure download</div>
+          <div class="big-number">Downloading...</div>
+        </div>
+        <div class="percent">0%</div>
+      </div>
+
+      <div class="progress-wrap">
+        <div class="progress">
+          <div class="label">
+            <div>Progress</div>
+            <div class="num">0%</div>
+          </div>
+          <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div class="fill"></div>
+          </div>
+        </div>
+
+        <div style="display:flex;gap:12px;margin-top:14px;align-items:center;justify-content:space-between">
+          <div style="font-size:13px;color:rgba(230,238,248,0.75)">ETA: 00:01:23</div>
+          <div style="font-size:13px;color:rgba(230,238,248,0.75);font-weight:700">Secure</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="visual" aria-hidden>
+      <div class="disk">
+        <div class="ring">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 3v12" stroke="#e6f2ff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M8 11l4 4 4-4" stroke="#e6f2ff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M21 21H3" stroke="#e6f2ff" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+      <div class="hint">Glassmorphism UI — progress controlled via JavaScript</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
